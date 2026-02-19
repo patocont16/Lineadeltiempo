@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Línea del Tiempo</title>
+    <link rel="stylesheet" href="diseños.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #2b3976 0%, #101010 100%);
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+            margin-bottom: 50px;
+            font-size: 2.5em;
+        }
+
+        .botones {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        button {
+            padding: 20px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            color: white;
+        }
+
+        .btn-android {
+            background-color: #3DDC84;
+        }
+
+        .btn-android:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(61, 220, 132, 0.4);
+        }
+
+        .btn-ios {
+            background-color: #555555;
+        }
+
+        .btn-ios:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(85, 85, 85, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Línea del Tiempo</h1>
+        <div class="botones">
+            <button class="btn-android" onclick="window.location.href='Android.html'">
+                Android
+            </button>
+            <button class="btn-ios" onclick="window.location.href='IOS.html'">
+                iOS
+            </button>
+        </div>
+    </div>
+</body>
+</html>
